@@ -1,0 +1,82 @@
+# Operating system and editor files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment and local configuration — commit templates only
+.env
+.env.*
+!.env.example
+!.env.sample
+*.local
+config/local.*
+
+# Credentials, keys, certificates, and service-account files
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+*.mobileprovision
+*.provisionprofile
+credentials*.json
+*credentials*.json
+service-account*.json
+*service-account*.json
+firebase-adminsdk*.json
+GoogleService-Info.plist
+google-services.json
+secrets/
+private/
+keys/
+
+# Local data, logs, and uploads
+*.log
+logs/
+tmp/
+.cache/
+coverage/
+*.sqlite
+*.sqlite3
+*.db
+uploads/
+local-data/
+
+# JavaScript / TypeScript
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Mobile platform local/build artifacts
+android/local.properties
+android/.gradle/
+android/app/build/
+android/build/
+ios/Pods/
+ios/build/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+**/xcuserdata/
+*.xcuserstate
+
+# Local test photos and exports: retain only deliberately anonymized fixtures
+sample-photos/private/
+test-fixtures/private/
+exports/
