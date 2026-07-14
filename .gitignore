@@ -80,3 +80,6 @@ ios/Flutter/flutter_export_environment.sh
 sample-photos/private/
 test-fixtures/private/
 exports/
+
+# Unreviewed local project notes — require explicit privacy review before publication
+ios-film-filter-app-codex-implementation-guide.md
